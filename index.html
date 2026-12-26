@@ -3,109 +3,135 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AYTAÇ TETHER EXCHANGE</title>
-<meta name="description" content="AYTAÇ TETHER EXCHANGE - USDT ve dijital varlıklar hakkında bilgilendirme.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USDT ve Tether Nedir? | AYTAÇ TETHER EXCHANGE</title>
+<meta name="description" content="USDT, Tether ve stablecoin hakkında bilgilendirme. Dijital varlıklar, güvenlik, riskler ve sorumlu kullanım hakkında AYTAÇ TETHER EXCHANGE.">
+<meta name="keywords" content="USDT, Tether, USDT nedir, Tether nedir, stablecoin, dijital varlıklar, USDT güvenliği, USDT alım satım hakkında bilgi, USDT bozmak hakkında bilgi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#090909">
+<link rel="canonical" href="https://aytacusdtexchange.com/">
 <style>
+:root{--gold:#d9b45b;--light:#f4e3b2;--bg:#090909;--panel:#151515;--muted:#b8b3a6}
 *{box-sizing:border-box}
-body{margin:0;background:#090909;color:#f5f0e5;font-family:Arial,sans-serif;line-height:1.7}
-header,footer{text-align:center;padding:22px;border-bottom:1px solid #9c7938}
-.logo{color:#e5c775;font:26px Georgia,serif}
-nav{text-align:center;padding:18px}
-nav a{color:#e5c775;text-decoration:none;margin:8px;font-size:13px}
-.hero{text-align:center;padding:90px 20px;background:radial-gradient(ellipse,#382b13,#090909 70%)}
-small{color:#d7b45e;letter-spacing:3px}
-h1{font:clamp(40px,8vw,72px) Georgia,serif;color:#f2d78c;line-height:1.15}
-p{color:#c9c1b1}
-.btn{display:inline-block;padding:12px 22px;margin:8px;border:1px solid #d8b45a;color:#f2d78c;text-decoration:none}
-.coin{margin:35px auto;width:105px;height:105px;border:2px solid #e2c16c;border-radius:50%;display:grid;place-items:center;color:#e2c16c;font-size:48px}
-section{padding:55px 20px;max-width:1050px;margin:auto}
-h2{text-align:center;color:#e5c775;font:34px Georgia,serif}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:#151515;border:1px solid #59451f;border-radius:8px;padding:22px}
-.card h3{color:#e5c775}
-.notice{border:1px solid #9c7938;background:#17130c;padding:22px;border-radius:8px}
-details{padding:16px;border-bottom:1px solid #59451f}
-summary{color:#e5c775;cursor:pointer}
-footer{border-top:1px solid #59451f;border-bottom:0;color:#aaa;font-size:12px}
-select{background:#17130c;color:#e5c775;padding:8px;border:1px solid #9c7938}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+a{color:var(--gold);text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #705a2b;padding:14px 5%}
+.nav{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:2px;color:var(--gold);font-size:17px}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:13px;color:#eee}
+select{background:#171717;color:var(--gold);border:1px solid #80672f;padding:8px;border-radius:6px}
+.hero{min-height:570px;padding:85px 6% 70px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#493716 0%,#17120b 38%,#090909 75%)}
+.hero:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:130px;background:linear-gradient(transparent,#090909)}
+.hero-inner{position:relative;z-index:1;max-width:850px}
+.logo{width:86px;height:86px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);font-size:48px;font-weight:bold;box-shadow:0 0 35px #d9b45b33}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.12;margin:18px 0;color:var(--light)}
+.hero p{font-size:18px;color:#ddd5c4;max-width:700px;margin:20px auto}
+.button{display:inline-block;border:1px solid var(--gold);padding:12px 24px;margin-top:16px;color:#090909;background:var(--gold);font-weight:bold;border-radius:4px}
+section{max-width:1100px;margin:auto;padding:65px 6%}
+h2{color:var(--gold);font-size:29px;margin:0 0 18px}
+h3{color:var(--light);margin-top:0}
+p{color:#d0ccc2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.card{background:linear-gradient(145deg,#1a1a1a,#101010);border:1px solid #554522;border-radius:10px;padding:24px}
+.card p{margin-bottom:0}
+.symbol{font-size:28px;color:var(--gold);margin-bottom:8px}
+.notice{border-left:3px solid var(--gold);background:#17140e;padding:20px 22px;margin-top:22px}
+.faq details{background:#151515;border:1px solid #40351e;padding:17px 20px;margin:12px 0;border-radius:7px}
+.faq summary{color:var(--light);font-weight:bold;cursor:pointer}
+footer{border-top:1px solid #554522;text-align:center;padding:35px 6%;color:#aaa;font-size:13px}
+footer strong{color:var(--gold)}
+@media(max-width:650px){header{padding:12px 4%}.nav{justify-content:center}nav{justify-content:center;gap:12px}.hero{min-height:510px;padding-top:65px}section{padding:48px 6%}}
 </style>
 </head>
 <body>
-<header><div class="logo">A AYTAÇ TETHER EXCHANGE</div></header>
+<header>
+<div class="nav">
+<a class="brand" href="#home">AYTAÇ TETHER EXCHANGE</a>
 <nav>
-<a href="#about">Hakkımızda</a>
-<a href="#usdt">USDT</a>
-<a href="#security">Güvenlik</a>
-<a href="#faq">SSS</a>
-<a href="#contact">İletişim</a>
-<select id="lang" onchange="language(this.value)">
-<option value="tr">TR</option>
-<option value="en">EN</option>
-<option value="ar">عربي</option>
-<option value="ru">RU</option>
-</select>
+<a href="#about" data-tr="Hakkımızda" data-en="About" data-ar="من نحن" data-ru="О нас">Hakkımızda</a>
+<a href="#usdt" data-tr="USDT Hakkında" data-en="About USDT" data-ar="عن USDT" data-ru="О USDT">USDT Hakkında</a>
+<a href="#security" data-tr="Güvenlik" data-en="Security" data-ar="الأمان" data-ru="Безопасность">Güvenlik</a>
+<a href="#faq" data-tr="SSS" data-en="FAQ" data-ar="الأسئلة" data-ru="Вопросы">SSS</a>
 </nav>
-<main>
+<select id="language" aria-label="Language">
+<option value="tr">Türkçe</option>
+<option value="en">English</option>
+<option value="ar">العربية</option>
+<option value="ru">Русский</option>
+</select>
+</div>
+</header>
+
+<main id="home">
 <div class="hero">
-<small>DİJİTAL VARLIKLAR HAKKINDA BİLGİLENDİRME</small>
+<div class="hero-inner">
+<div class="logo">₮</div>
+<div class="eyebrow" data-tr="DİJİTAL VARLIKLAR HAKKINDA BİLGİLENDİRME" data-en="INFORMATION ABOUT DIGITAL ASSETS" data-ar="معلومات حول الأصول الرقمية" data-ru="ИНФОРМАЦИЯ О ЦИФРОВЫХ АКТИВАХ">DİJİTAL VARLIKLAR HAKKINDA BİLGİLENDİRME</div>
 <h1>AYTAÇ<br>TETHER EXCHANGE</h1>
-<p>USDT ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme.</p>
-<a class="btn" href="#usdt">BİLGİLENDİRME</a>
-<a class="btn" href="#contact">İLETİŞİM</a>
-<div class="coin">₮</div>
+<p data-tr="USDT, Tether ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme." data-en="Clear, understandable and responsible information about USDT, Tether and digital assets." data-ar="معلومات واضحة ومفهومة ومسؤولة حول USDT وTether والأصول الرقمية." data-ru="Понятная и ответственная информация о USDT, Tether и цифровых активах.">USDT, Tether ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme.</p>
+<a class="button" href="#usdt" data-tr="USDT Hakkında Bilgi Al" data-en="Learn About USDT" data-ar="تعرف على USDT" data-ru="Узнать о USDT">USDT Hakkında Bilgi Al</a>
 </div>
+</div>
+
 <section id="about">
-<h2>Hakkımızda</h2>
-<p>AYTAÇ TETHER EXCHANGE, dijital varlıklar ve USDT hakkında temel bilgileri, güvenlik ilkelerini ve dikkat edilmesi gereken konuları anlaşılır biçimde paylaşmayı amaçlayan bir bilgilendirme platformudur.</p>
-<div class="cards">
-<div class="card"><h3>Şeffaf Bilgilendirme</h3><p>Temel kavramları açık ve sade bir dille paylaşmayı amaçlıyoruz.</p></div>
-<div class="card"><h3>Güvenlik</h3><p>Dijital varlıklarda hesap, cüzdan ve transfer güvenliğine dikkat edin.</p></div>
-<div class="card"><h3>Sorumlu Yaklaşım</h3><p>Karar vermeden önce araştırma yapın ve riskleri değerlendirin.</p></div>
-</div>
+<h2 data-tr="Hakkımızda" data-en="About Us" data-ar="من نحن" data-ru="О нас">Hakkımızda</h2>
+<p data-tr="AYTAÇ TETHER EXCHANGE, Tether (USDT) ve dijital varlık ekosistemi hakkında bilgilendirici içerikler sunmak amacıyla hazırlanmış bir internet platformudur. Amacımız, ziyaretçilerin dijital varlıklarla ilgili kavramları daha anlaşılır şekilde öğrenmesine yardımcı olmaktır." data-en="AYTAÇ TETHER EXCHANGE is an informational website about Tether (USDT) and the digital asset ecosystem. Our aim is to help visitors understand digital asset concepts more clearly." data-ar="AYTAÇ TETHER EXCHANGE منصة معلوماتية حول Tether (USDT) ونظام الأصول الرقمية. هدفنا مساعدة الزوار على فهم المفاهيم المتعلقة بالأصول الرقمية." data-ru="AYTAÇ TETHER EXCHANGE — информационный сайт о Tether (USDT) и экосистеме цифровых активов. Наша цель — помочь посетителям лучше понять связанные с ними понятия.">AYTAÇ TETHER EXCHANGE, Tether (USDT) ve dijital varlık ekosistemi hakkında bilgilendirici içerikler sunmak amacıyla hazırlanmış bir internet platformudur. Amacımız, ziyaretçilerin dijital varlıklarla ilgili kavramları daha anlaşılır şekilde öğrenmesine yardımcı olmaktır.</p>
 </section>
+
 <section id="usdt">
-<h2>USDT Hakkında</h2>
-<p>USDT, değerini ABD dolarına yakın tutmayı hedefleyen bir kripto varlıktır. Bu hedef, değerinin veya erişilebilirliğinin garanti edildiği anlamına gelmez.</p>
-<div class="notice"><strong>Önemli:</strong> Dijital varlıklar fiyat, teknoloji, ağ, saklama, karşı taraf ve mevzuat riskleri içerebilir. İşlem öncesinde bağımsız araştırma yapın.</div>
+<h2 data-tr="USDT ve Tether Hakkında" data-en="About USDT and Tether" data-ar="حول USDT وTether" data-ru="О USDT и Tether">USDT ve Tether Hakkında</h2>
+<p data-tr="USDT, Tether tarafından çıkarılan ve ABD dolarına sabitlenmeyi hedefleyen bir stablecoin türüdür. Stablecoin kavramı, değeri bir varlığa veya para birimine bağlı tutulmaya çalışılan dijital varlıkları ifade eder. Tether (USDT), dijital varlık piyasalarında yaygın olarak kullanılan kripto varlıklardan biridir." data-en="USDT is a stablecoin issued by Tether that aims to maintain a value linked to the US dollar. Stablecoins are digital assets designed to track the value of an asset or currency. Tether (USDT) is widely used in digital asset markets." data-ar="USDT هي عملة مستقرة تصدرها Tether وتهدف إلى الحفاظ على قيمة مرتبطة بالدولار الأمريكي. تشير العملات المستقرة إلى أصول رقمية تسعى إلى تتبع قيمة أصل أو عملة." data-ru="USDT — стейблкоин, выпускаемый Tether и стремящийся поддерживать привязку к доллару США. Стейблкоины — это цифровые активы, предназначенные для отслеживания стоимости актива или валюты.">USDT, Tether tarafından çıkarılan ve ABD dolarına sabitlenmeyi hedefleyen bir stablecoin türüdür. Stablecoin kavramı, değeri bir varlığa veya para birimine bağlı tutulmaya çalışılan dijital varlıkları ifade eder. Tether (USDT), dijital varlık piyasalarında yaygın olarak kullanılan kripto varlıklardan biridir.</p>
+<div class="grid">
+<div class="card"><div class="symbol">₮</div><h3>USDT</h3><p data-tr="Tether tarafından çıkarılan dijital stablecoin." data-en="A digital stablecoin issued by Tether." data-ar="عملة رقمية مستقرة تصدرها Tether." data-ru="Цифровой стейблкоин, выпускаемый Tether.">Tether tarafından çıkarılan dijital stablecoin.</p></div>
+<div class="card"><div class="symbol">◎</div><h3 data-tr="Stablecoin Nedir?" data-en="What Is a Stablecoin?" data-ar="ما هي العملة المستقرة؟" data-ru="Что такое стейблкоин?">Stablecoin Nedir?</h3><p data-tr="Değeri genellikle bir para birimine veya varlığa bağlanmaya çalışılan dijital varlık türüdür." data-en="A type of digital asset designed to track the value of a currency or asset." data-ar="نوع من الأصول الرقمية يهدف إلى تتبع قيمة عملة أو أصل." data-ru="Тип цифрового актива, стремящийся отслеживать стоимость валюты или актива.">Değeri genellikle bir para birimine veya varlığa bağlanmaya çalışılan dijital varlık türüdür.</p></div>
+<div class="card"><div class="symbol">⌁</div><h3 data-tr="Blokzincir" data-en="Blockchain" data-ar="بلوك تشين" data-ru="Блокчейн">Blokzincir</h3><p data-tr="Dijital işlemlerin kaydedilmesini sağlayan dağıtık kayıt teknolojisidir." data-en="A distributed ledger technology used to record digital transactions." data-ar="تقنية سجل موزع تُستخدم لتسجيل المعاملات الرقمية." data-ru="Технология распределённого реестра для записи цифровых операций.">Dijital işlemlerin kaydedilmesini sağlayan dağıtık kayıt teknolojisidir.</p></div>
+</div>
+<div class="notice"><strong data-tr="Önemli:" data-en="Important:" data-ar="مهم:" data-ru="Важно:">Önemli:</strong> <span data-tr="USDT'nin dolar ile bağlantılı olmayı hedeflemesi, değerinin veya erişilebilirliğinin her koşulda garanti edildiği anlamına gelmez." data-en="A target link to the US dollar does not mean that USDT's value or availability is guaranteed under all circumstances." data-ar="لا يعني الارتباط المستهدف بالدولار أن قيمة USDT أو توفرها مضمون في جميع الظروف." data-ru="Целевая привязка к доллару не означает, что стоимость или доступность USDT гарантированы при любых обстоятельствах.">USDT'nin dolar ile bağlantılı olmayı hedeflemesi, değerinin veya erişilebilirliğinin her koşulda garanti edildiği anlamına gelmez.</span></div>
 </section>
+
 <section id="security">
-<h2>Güvenlik İlkeleri</h2>
-<div class="cards">
-<div class="card"><h3>Bağlantıları Kontrol Edin</h3><p>Web sitesi adreslerini dikkatle kontrol edin. Şüpheli bağlantılara tıklamayın.</p></div>
-<div class="card"><h3>Bilgilerinizi Koruyun</h3><p>Şifrelerinizi, doğrulama kodlarınızı ve cüzdan kurtarma kelimelerinizi paylaşmayın.</p></div>
-<div class="card"><h3>Transferleri Kontrol Edin</h3><p>Transfer öncesinde ağ ve cüzdan adresinin doğru olduğundan emin olun.</p></div>
+<h2 data-tr="Güvenlik ve Riskler" data-en="Security and Risks" data-ar="الأمان والمخاطر" data-ru="Безопасность и риски">Güvenlik ve Riskler</h2>
+<div class="grid">
+<div class="card"><h3 data-tr="Cüzdan Güvenliği" data-en="Wallet Security" data-ar="أمان المحفظة" data-ru="Безопасность кошелька">Cüzdan Güvenliği</h3><p data-tr="Özel anahtarlarınızı ve kurtarma kelimelerinizi kimseyle paylaşmayın. Güçlü güvenlik önlemleri kullanın." data-en="Never share your private keys or recovery phrases. Use strong security measures." data-ar="لا تشارك مفاتيحك الخاصة أو عبارات الاسترداد مع أي شخص." data-ru="Никогда не сообщайте никому свои закрытые ключи или фразы восстановления.">Özel anahtarlarınızı ve kurtarma kelimelerinizi kimseyle paylaşmayın. Güçlü güvenlik önlemleri kullanın.</p></div>
+<div class="card"><h3 data-tr="Ağ Kontrolü" data-en="Network Verification" data-ar="التحقق من الشبكة" data-ru="Проверка сети">Ağ Kontrolü</h3><p data-tr="Dijital varlık gönderimlerinde doğru blokzincir ağını ve alıcı adresini dikkatle kontrol edin." data-en="Carefully verify the blockchain network and recipient address before sending digital assets." data-ar="تحقق بعناية من شبكة البلوك تشين وعنوان المستلم قبل إرسال الأصول الرقمية." data-ru="Перед отправкой цифровых активов внимательно проверьте сеть блокчейна и адрес получателя.">Dijital varlık gönderimlerinde doğru blokzincir ağını ve alıcı adresini dikkatle kontrol edin.</p></div>
+<div class="card"><h3 data-tr="Dolandırıcılığa Dikkat" data-en="Avoid Scams" data-ar="تجنب الاحتيال" data-ru="Остерегайтесь мошенничества">Dolandırıcılığa Dikkat</h3><p data-tr="Sahte internet sitelerine, kimlik avı mesajlarına ve garanti kazanç vaatlerine karşı dikkatli olun." data-en="Beware of fake websites, phishing messages and promises of guaranteed returns." data-ar="احذر المواقع المزيفة ورسائل التصيد ووعود الأرباح المضمونة." data-ru="Остерегайтесь поддельных сайтов, фишинговых сообщений и обещаний гарантированной прибыли.">Sahte internet sitelerine, kimlik avı mesajlarına ve garanti kazanç vaatlerine karşı dikkatli olun.</p></div>
 </div>
 </section>
-<section id="faq">
-<h2>Sıkça Sorulan Sorular</h2>
-<details><summary>USDT nedir?</summary><p>ABD dolarını takip etmeyi hedefleyen bir kripto varlıktır. Risksiz veya garantili değildir.</p></details>
-<details><summary>Bu site üzerinden alım satım yapabilir miyim?</summary><p>Hayır. Bu site şu anda yalnızca genel bilgilendirme amaçlıdır. Alım satım, transfer, ödeme veya saklama hizmeti sunmaz.</p></details>
-<details><summary>Dijital varlıklar risksiz midir?</summary><p>Hayır. Piyasa, teknoloji, operasyon ve mevzuat riskleri bulunabilir.</p></details>
+
+<section id="faq" class="faq">
+<h2 data-tr="Sıkça Sorulan Sorular" data-en="Frequently Asked Questions" data-ar="الأسئلة الشائعة" data-ru="Часто задаваемые вопросы">Sıkça Sorulan Sorular</h2>
+<details><summary data-tr="USDT nedir?" data-en="What is USDT?" data-ar="ما هو USDT؟" data-ru="Что такое USDT?">USDT nedir?</summary><p data-tr="USDT, Tether tarafından çıkarılan ve ABD dolarına sabitlenmeyi hedefleyen bir stablecoin'dir." data-en="USDT is a stablecoin issued by Tether that aims to track the US dollar.">USDT, Tether tarafından çıkarılan ve ABD dolarına sabitlenmeyi hedefleyen bir stablecoin'dir.</p></details>
+<details><summary data-tr="Tether nedir?" data-en="What is Tether?" data-ar="ما هي Tether؟" data-ru="Что такое Tether?">Tether nedir?</summary><p data-tr="Tether, USDT stablecoin'inin ihraççısı olan şirkettir." data-en="Tether is the company that issues the USDT stablecoin.">Tether, USDT stablecoin'inin ihraççısı olan şirkettir.</p></details>
+<details><summary data-tr="USDT risksiz midir?" data-en="Is USDT risk-free?" data-ar="هل USDT خالية من المخاطر؟" data-ru="Безопасен ли USDT?">USDT risksiz midir?</summary><p data-tr="Hayır. Piyasa, ihraççı, saklama, ağ ve düzenleyici riskler bulunabilir. İşlem yapmadan önce kendi araştırmanızı yapın." data-en="No. Issuer, market, custody, network and regulatory risks may apply. Do your own research before taking action.">Hayır. Piyasa, ihraççı, saklama, ağ ve düzenleyici riskler bulunabilir. İşlem yapmadan önce kendi araştırmanızı yapın.</p></details>
+<details><summary data-tr="AYTAÇ TETHER EXCHANGE işlem hizmeti sunuyor mu?" data-en="Does AYTAÇ TETHER EXCHANGE offer transactions?" data-ar="هل تقدم AYTAÇ TETHER EXCHANGE خدمات معاملات؟" data-ru="Предлагает ли AYTAÇ TETHER EXCHANGE операции?">AYTAÇ TETHER EXCHANGE işlem hizmeti sunuyor mu?</summary><p data-tr="Bu internet sitesi şu anda genel bilgilendirme amacı taşımaktadır. Bu site üzerinden alım satım, transfer, ödeme veya saklama hizmeti sunulmamaktadır." data-en="This website is currently for general information only. It does not provide trading, transfer, payment or custody services.">Bu internet sitesi şu anda genel bilgilendirme amacı taşımaktadır. Bu site üzerinden alım satım, transfer, ödeme veya saklama hizmeti sunulmamaktadır.</p></details>
 </section>
-<section id="contact">
-<h2>İletişim</h2>
-<p style="text-align:center">Genel bilgi talepleri için iletişim kanallarımız bu bölümde duyurulacaktır.</p>
+
+<section>
+<h2 data-tr="Önemli Bilgilendirme" data-en="Important Notice" data-ar="إشعار مهم" data-ru="Важное уведомление">Önemli Bilgilendirme</h2>
+<div class="notice">
+<p data-tr="Bu internet sitesi yalnızca genel bilgilendirme ve eğitim amacıyla hazırlanmıştır. Herhangi bir yatırım tavsiyesi, finansal danışmanlık, alım satım teklifi veya aracılık hizmeti sunmaz. Bu site üzerinden dijital varlık alım satımı, transferi, ödemesi veya saklaması yapılmamaktadır. Dijital varlıklar risk içerir. Mevzuat ve yetkilendirme gereklilikleri ilgili ülkelerde değişebilir." data-en="This website is for general information and educational purposes only. It does not provide investment advice, financial advice, trading offers or brokerage services. No digital asset trading, transfers, payments or custody are provided through this website. Digital assets involve risk. Regulatory requirements vary by jurisdiction." data-ar="هذا الموقع مخصص للمعلومات العامة والتثقيف فقط. ولا يقدم نصائح استثمارية أو مالية أو عروض تداول أو خدمات وساطة. لا يتم عبر هذا الموقع تقديم خدمات تداول الأصول الرقمية أو تحويلها أو حفظها." data-ru="Этот сайт предназначен только для общей информации и обучения. Он не предоставляет инвестиционных или финансовых рекомендаций, предложений по торговле или брокерских услуг. Через сайт не осуществляются торговля, переводы, платежи или хранение цифровых активов.">Bu internet sitesi yalnızca genel bilgilendirme ve eğitim amacıyla hazırlanmıştır. Herhangi bir yatırım tavsiyesi, finansal danışmanlık, alım satım teklifi veya aracılık hizmeti sunmaz. Bu site üzerinden dijital varlık alım satımı, transferi, ödemesi veya saklaması yapılmamaktadır. Dijital varlıklar risk içerir. Mevzuat ve yetkilendirme gereklilikleri ilgili ülkelerde değişebilir.</p>
+</div>
 </section>
 </main>
+
 <footer>
-© 2026 AYTAÇ TETHER EXCHANGE. Tüm hakları saklıdır.<br>
-Bu site genel bilgilendirme amaçlıdır; yatırım tavsiyesi veya finansal hizmet teklifi değildir.
+<strong>AYTAÇ TETHER EXCHANGE</strong>
+<p data-tr="USDT ve Tether hakkında bilgilendirme platformu." data-en="An information platform about USDT and Tether." data-ar="منصة معلومات حول USDT وTether." data-ru="Информационная платформа о USDT и Tether.">USDT ve Tether hakkında bilgilendirme platformu.</p>
+<p>© <span id="year"></span> AYTAÇ TETHER EXCHANGE. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved." data-ar="جميع الحقوق محفوظة." data-ru="Все права защищены.">Tüm hakları saklıdır.</span></p>
 </footer>
 <script>
-const words={
-en:["About Us","About USDT","Security","FAQ","Contact","Clear and responsible information about USDT and digital assets."],
-ar:["من نحن","حول USDT","الأمان","الأسئلة الشائعة","اتصل بنا","معلومات واضحة ومسؤولة حول USDT والأصول الرقمية."],
-ru:["О нас","О USDT","Безопасность","Вопросы","Контакты","Понятная и ответственная информация о USDT и цифровых активах."]
-};
-function language(v){
-if(v==="tr"){location.reload();return}
-let w=words[v],a=document.querySelectorAll("nav a");
-for(let i=0;i<5;i++)a[i].textContent=w[i];
-document.querySelector(".hero p").textContent=w[5];
-document.documentElement.lang=v;
-document.documentElement.dir=v==="ar"?"rtl":"ltr";
-}
+document.getElementById("year").textContent=new Date().getFullYear();
+const language=document.getElementById("language");
+language.addEventListener("change",function(){
+const lang=this.value;
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-"+lang+"]").forEach(function(el){
+el.textContent=el.getAttribute("data-"+lang);
+});
+});
 </script>
 </body>
 </html>
