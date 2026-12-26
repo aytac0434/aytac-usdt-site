@@ -1,8 +1,4 @@
-AYTAC TETHER EXCHANGE - YAYINA HAZIR DOSYALAR
-
-GitHub Pages deposunda mevcut ana sayfa dosyası olan index.html dosyasını bu paketteki index.html ile değiştirin.
-robots.txt ve sitemap.xml dosyalarını depo ana dizinine ekleyin.
-Site dört dil içerir: Türkçe, İngilizce, Arapça ve Rusça.
-
-Önemli: Bu sürüm bilgilendirme amaçlıdır. Alım-satım, aracılık, saklama, transfer veya ödeme hizmeti sunduğunu iddia etmez.
-İşletme iletişim ve yasal bilgiler doğrulanana kadar WhatsApp bağlantısı eklenmemiştir.
+AYTAÇ TETHER EXCHANGE website package
+Upload the contents of this folder to the root of the GitHub Pages repository.
+Keep the existing CNAME file containing: aytacusdtexchange.com
+This is an informational website only; it does not offer trading, custody, brokerage, transfer or payment services.
