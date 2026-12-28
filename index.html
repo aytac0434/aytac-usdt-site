@@ -2,344 +2,117 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AYTAÇ TETHER EXCHANGE. USDT ve dijital varlıklar hakkında bilgilendirme, güvenlik ve yasal çerçeve.">
-<meta name="keywords" content="USDT, Tether, dijital varlıklar, USDT bilgilendirme">
-<meta name="theme-color" content="#07120f">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AYTAÇ TETHER EXCHANGE - USDT ve dijital varlıklar hakkında bilgilendirme.">
 <title>AYTAÇ TETHER EXCHANGE</title>
-
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  background:#050907;
-  color:#f5ead0;
-  font-family:Arial,Helvetica,sans-serif;
-}
-header{
-  min-height:76px;
-  padding:15px 5%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
-  background:linear-gradient(90deg,#050907,#10251c);
-  border-bottom:1px solid #b9944b;
-}
-.logo{
-  color:#e5c477;
-  font-size:21px;
-  font-weight:bold;
-  letter-spacing:2px;
-}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{
-  color:#f5ead0;
-  text-decoration:none;
-  font-size:14px;
-}
-nav a:hover{color:#e5c477}
-.languages{display:flex;gap:7px}
-.languages button{
-  background:transparent;
-  color:#e5c477;
-  border:1px solid #98763c;
-  padding:7px 9px;
-  cursor:pointer;
-  border-radius:5px;
-}
-.hero{
-  position:relative;
-  width:100%;
-  overflow:hidden;
-  background:#07120f;
-}
-.hero img{
-  display:block;
-  width:100%;
-  height:auto;
-}
-.clock-panel{
-  position:absolute;
-  left:4%;
-  top:12%;
-  padding:12px 17px;
-  min-width:190px;
-  color:#b9ffd3;
-  background:rgba(0,15,10,.82);
-  border:1px solid rgba(91,255,157,.65);
-  border-radius:8px;
-  box-shadow:0 0 20px rgba(0,255,120,.18);
-  text-align:center;
-}
-.clock-label{
-  font-size:10px;
-  letter-spacing:2px;
-  color:#8ce6ad;
-}
-#clock{
-  font-size:clamp(20px,3vw,30px);
-  font-weight:bold;
-  margin:5px 0;
-  text-shadow:0 0 12px #36e987;
-}
+body{margin:0;background:#050907;color:#f5ead0;font-family:Arial,sans-serif}
+header{padding:18px;background:#091710;border-bottom:1px solid #bd9850;text-align:center}
+.logo{color:#e5c477;font-size:22px;font-weight:bold;letter-spacing:2px}
+nav{margin-top:14px;display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+nav a{color:#f5ead0;text-decoration:none;font-size:14px}
+.languages{margin-top:12px}
+button{background:#10251a;color:#e5c477;border:1px solid #98763c;padding:7px 12px;border-radius:5px}
+.hero{position:relative;width:100%;background:#07120f}
+.hero img{display:block;width:100%;height:auto}
+.clock{position:absolute;top:10%;left:4%;background:#00150dcc;border:1px solid #55e895;border-radius:8px;padding:10px;color:#b9ffd3;text-align:center}
+#time{font-size:25px;font-weight:bold}
 #date{font-size:12px}
-.intro{
-  text-align:center;
-  padding:55px 20px 35px;
-}
+.intro{text-align:center;padding:35px 20px}
 h1,h2{color:#e5c477}
-h1{font-size:clamp(25px,4vw,42px);margin:0 0 15px}
-.intro p{
-  max-width:850px;
-  margin:0 auto;
-  color:#d7d0bd;
-  line-height:1.8;
-}
-.sections{
-  max-width:1100px;
-  margin:0 auto;
-  padding:20px;
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:18px;
-}
-.panel{
-  padding:25px;
-  border:1px solid #806633;
-  border-radius:10px;
-  background:linear-gradient(145deg,#12251c,#09120e);
-}
-.panel h2{font-size:20px;margin-top:0}
-.panel p{color:#d4d0c5;line-height:1.7;font-size:14px}
-.contact{
-  text-align:center;
-  padding:45px 20px;
-  background:#0b1811;
-  border-top:1px solid #806633;
-}
-.contact p{color:#d4d0c5;line-height:1.7}
-.disclaimer{
-  max-width:1000px;
-  margin:25px auto;
-  padding:20px;
-  color:#c7c1b3;
-  font-size:12px;
-  line-height:1.8;
-  text-align:center;
-}
-footer{
-  text-align:center;
-  padding:20px;
-  color:#9c927c;
-  border-top:1px solid #574727;
-  font-size:12px;
-}
-.whatsapp{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  z-index:10;
-  width:57px;
-  height:57px;
-  border-radius:50%;
-  background:#20c767;
-  color:white;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-decoration:none;
-  font-size:29px;
-  box-shadow:0 3px 18px #000;
-}
-@media(max-width:600px){
-  header{justify-content:center;text-align:center}
-  nav{justify-content:center}
-  .clock-panel{
-    left:3%;
-    top:5%;
-    min-width:125px;
-    padding:7px 9px;
-  }
-  .clock-label{font-size:8px}
-  #clock{font-size:17px}
-  #date{font-size:9px}
-  .intro{padding:35px 18px 20px}
-}
+.intro p,.panel p,.contact p{color:#d7d0bd;line-height:1.8}
+.sections{max-width:1100px;margin:auto;padding:15px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.panel{padding:22px;border:1px solid #806633;border-radius:10px;background:linear-gradient(145deg,#12251c,#09120e)}
+.contact{text-align:center;padding:35px 20px;background:#0b1811}
+.disclaimer{max-width:950px;margin:auto;padding:25px;color:#c7c1b3;font-size:12px;line-height:1.8;text-align:center}
+footer{text-align:center;padding:18px;border-top:1px solid #574727;color:#9c927c;font-size:12px}
+.whatsapp{position:fixed;right:18px;bottom:18px;background:#20c767;color:white;text-decoration:none;border-radius:50%;width:55px;height:55px;display:flex;align-items:center;justify-content:center;font-size:27px}
+@media(max-width:600px){.clock{top:4%;left:3%;padding:6px}#time{font-size:16px}#date{font-size:9px}.logo{font-size:17px}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">AYTAÇ TETHER EXCHANGE</div>
-
-  <nav>
-    <a href="#anasayfa">Ana Sayfa</a>
-    <a href="#hakkimizda">Hakkımızda</a>
-    <a href="#bilgilendirme">Bilgilendirme</a>
-    <a href="#guvenlik">Güvenlik</a>
-    <a href="#iletisim">İletişim</a>
-  </nav>
-
-  <div class="languages">
-    <button onclick="setLanguage('tr')">TR</button>
-    <button onclick="setLanguage('en')">EN</button>
-    <button onclick="setLanguage('ar')">AR</button>
-    <button onclick="setLanguage('ru')">RU</button>
-  </div>
+<div class="logo">AYTAÇ TETHER EXCHANGE</div>
+<nav>
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#hakkimizda">Hakkımızda</a>
+<a href="#bilgi">Bilgilendirme</a>
+<a href="#guvenlik">Güvenlik</a>
+<a href="#iletisim">İletişim</a>
+</nav>
+<div class="languages">
+<button onclick="dil('tr')">TR</button>
+<button onclick="dil('en')">EN</button>
+<button onclick="dil('ar')">AR</button>
+<button onclick="dil('ru')">RU</button>
+</div>
 </header>
 
 <main id="anasayfa">
-  <section class="hero">
-    <img src="aytac-homepage.png" alt="AYTAÇ TETHER EXCHANGE İstanbul ve Tether temalı ana sayfa görseli">
+<section class="hero">
+<img src="aytac-homepage.png" alt="AYTAÇ TETHER EXCHANGE ana sayfa görseli">
+<div class="clock">
+<div>ISTANBUL • TÜRKİYE</div>
+<div id="time">00:00:00</div>
+<div id="date"></div>
+</div>
+</section>
 
-    <div class="clock-panel">
-      <div class="clock-label">ISTANBUL • TÜRKİYE</div>
-      <div id="clock">00:00:00</div>
-      <div id="date">Tarih yükleniyor</div>
-    </div>
-  </section>
+<section class="intro">
+<h1 id="baslik">Dijital Varlıklar Hakkında Bilgilendirme</h1>
+<p id="aciklama">AYTAÇ TETHER EXCHANGE, USDT ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme sunmayı amaçlar.</p>
+</section>
 
-  <section class="intro">
-    <h1 id="main-title">Dijital Varlıklar Hakkında Bilgilendirme</h1>
-    <p id="main-description">
-      AYTAÇ TETHER EXCHANGE, USDT ve dijital varlıklar hakkında
-      açık, anlaşılır ve sorumlu bilgilendirme sunmayı amaçlar.
-    </p>
-  </section>
+<section class="sections">
+<article class="panel" id="hakkimizda">
+<h2 id="hakkimizda-baslik">Hakkımızda</h2>
+<p id="hakkimizda-yazi">Dijital varlıklar hakkında bilgilendirici içerikler sunmayı ve güvenlik farkındalığını desteklemeyi amaçlayan bilgilendirme platformudur.</p>
+</article>
+<article class="panel" id="bilgi">
+<h2 id="bilgi-baslik">Bilgilendirme</h2>
+<p id="bilgi-yazi">USDT (Tether), değerini ABD dolarına sabitlemeyi hedefleyen bir dijital varlıktır. Dijital varlıklar çeşitli riskler içerebilir.</p>
+</article>
+<article class="panel" id="guvenlik">
+<h2 id="guvenlik-baslik">Güvenlik</h2>
+<p id="guvenlik-yazi">Şifrelerinizi ve doğrulama kodlarınızı kimseyle paylaşmayın. Adresleri ve ağ bilgilerini dikkatle kontrol edin.</p>
+</article>
+</section>
 
-  <section class="sections">
-    <article class="panel" id="hakkimizda">
-      <h2 id="about-title">Hakkımızda</h2>
-      <p id="about-text">
-        Dijital varlıklar konusunda bilgilendirici içerikler sunmak,
-        güvenlik farkındalığını desteklemek ve kullanıcıların doğru
-        bilgiye ulaşmasına yardımcı olmak amacıyla hazırlanmış
-        bilgilendirme platformudur.
-      </p>
-    </article>
+<section class="contact" id="iletisim">
+<h2 id="iletisim-baslik">İletişim</h2>
+<p id="iletisim-yazi">Genel bilgilendirme sorularınız için bizimle iletişime geçebilirsiniz.</p>
+</section>
 
-    <article class="panel" id="bilgilendirme">
-      <h2 id="info-title">Bilgilendirme</h2>
-      <p id="info-text">
-        USDT (Tether), değerini ABD dolarına sabitlemeyi hedefleyen
-        bir dijital varlıktır. Dijital varlıkların kullanımı ve
-        saklanması çeşitli riskler içerebilir.
-      </p>
-    </article>
-
-    <article class="panel" id="guvenlik">
-      <h2 id="security-title">Güvenlik</h2>
-      <p id="security-text">
-        Şifrelerinizi ve doğrulama kodlarınızı kimseyle paylaşmayın.
-        İşlem yapmadan önce adresleri ve ağ bilgilerini dikkatle
-        kontrol edin. Şüpheli bağlantılara tıklamayın.
-      </p>
-    </article>
-  </section>
-
-  <section class="contact" id="iletisim">
-    <h2 id="contact-title">İletişim</h2>
-    <p id="contact-text">
-      Bilgilendirme ve genel sorularınız için bizimle iletişime geçebilirsiniz.
-    </p>
-  </section>
-
-  <section class="disclaimer" id="disclaimer">
-    Bu internet sitesi genel bilgilendirme amacıyla hazırlanmıştır.
-    Site üzerinden alım satım, aracılık, saklama, transfer veya ödeme
-    hizmeti sunulmamaktadır. Yatırım danışmanlığı verilmemektedir.
-    Dijital varlıklar risk içerir. Herhangi bir karar vermeden önce
-    kendi araştırmanızı yapmanız gerekir.
-  </section>
+<div class="disclaimer">
+Bu internet sitesi genel bilgilendirme amacıyla hazırlanmıştır. Alım satım, aracılık, saklama, transfer veya ödeme hizmeti sunulmamaktadır. Yatırım danışmanlığı verilmemektedir. Dijital varlıklar risk içerir.
+</div>
 </main>
 
-<footer>
-  © <span id="year"></span> AYTAÇ TETHER EXCHANGE — Tüm hakları saklıdır.
-</footer>
-
-<a class="whatsapp"
-   href="https://wa.me/905050528304"
-   target="_blank"
-   rel="noopener"
-   aria-label="WhatsApp ile iletişim">✆</a>
+<footer>© 2026 AYTAÇ TETHER EXCHANGE — Tüm hakları saklıdır.</footer>
+<a class="whatsapp" href="https://wa.me/905050528304" target="_blank" rel="noopener">✆</a>
 
 <script>
-function updateClock(){
-  const now = new Date();
-  const options = {timeZone:"Europe/Istanbul"};
-  document.getElementById("clock").textContent =
-    new Intl.DateTimeFormat("tr-TR",{
-      ...options,hour:"2-digit",minute:"2-digit",second:"2-digit",
-      hour12:false
-    }).format(now);
-
-  document.getElementById("date").textContent =
-    new Intl.DateTimeFormat("tr-TR",{
-      ...options,day:"2-digit",month:"long",year:"numeric"
-    }).format(now);
-
-  document.getElementById("year").textContent =
-    new Intl.DateTimeFormat("tr-TR",{...options,year:"numeric"}).format(now);
+function saat(){
+const n=new Date();
+document.getElementById("time").textContent=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(n);
+document.getElementById("date").textContent=new Intl.DateTimeFormat("tr-TR",{timeZone:"Europe/Istanbul",day:"2-digit",month:"long",year:"numeric"}).format(n);
 }
-updateClock();
-setInterval(updateClock,1000);
+saat();setInterval(saat,1000);
 
-const translations = {
-  tr:{
-    title:"Dijital Varlıklar Hakkında Bilgilendirme",
-    desc:"AYTAÇ TETHER EXCHANGE, USDT ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme sunmayı amaçlar.",
-    about:"Hakkımızda",aboutText:"Dijital varlıklar konusunda bilgilendirici içerikler sunmak, güvenlik farkındalığını desteklemek ve kullanıcıların doğru bilgiye ulaşmasına yardımcı olmak amacıyla hazırlanmış bilgilendirme platformudur.",
-    info:"Bilgilendirme",infoText:"USDT (Tether), değerini ABD dolarına sabitlemeyi hedefleyen bir dijital varlıktır. Dijital varlıkların kullanımı ve saklanması çeşitli riskler içerebilir.",
-    security:"Güvenlik",securityText:"Şifrelerinizi ve doğrulama kodlarınızı kimseyle paylaşmayın. İşlem yapmadan önce adresleri ve ağ bilgilerini dikkatle kontrol edin. Şüpheli bağlantılara tıklamayın.",
-    contact:"İletişim",contactText:"Bilgilendirme ve genel sorularınız için bizimle iletişime geçebilirsiniz."
-  },
-  en:{
-    title:"Information About Digital Assets",
-    desc:"AYTAÇ TETHER EXCHANGE aims to provide clear, understandable and responsible information about USDT and digital assets.",
-    about:"About Us",aboutText:"An information platform created to share educational content about digital assets and promote security awareness.",
-    info:"Information",infoText:"USDT (Tether) is a digital asset designed to maintain a value linked to the US dollar. Digital assets involve risks.",
-    security:"Security",securityText:"Never share your passwords or verification codes. Carefully check addresses and network details.",
-    contact:"Contact",contactText:"You can contact us for general questions and information."
-  },
-  ar:{
-    title:"معلومات حول الأصول الرقمية",
-    desc:"تهدف AYTAÇ TETHER EXCHANGE إلى تقديم معلومات واضحة ومسؤولة حول USDT والأصول الرقمية.",
-    about:"من نحن",aboutText:"منصة معلومات تهدف إلى نشر محتوى توعوي حول الأصول الرقمية وتعزيز الوعي الأمني.",
-    info:"معلومات",infoText:"USDT (Tether) أصل رقمي يهدف إلى الحفاظ على قيمة مرتبطة بالدولار الأمريكي. تنطوي الأصول الرقمية على مخاطر.",
-    security:"الأمان",securityText:"لا تشارك كلمات المرور أو رموز التحقق مع أي شخص. تحقق من العناوين ومعلومات الشبكة بعناية.",
-    contact:"اتصل بنا",contactText:"يمكنك التواصل معنا للاستفسارات العامة."
-  },
-  ru:{
-    title:"Информация о цифровых активах",
-    desc:"AYTAÇ TETHER EXCHANGE стремится предоставлять понятную и ответственную информацию о USDT и цифровых активах.",
-    about:"О нас",aboutText:"Информационная платформа, созданная для публикации материалов о цифровых активах и безопасности.",
-    info:"Информация",infoText:"USDT (Tether) — цифровой актив, стремящийся поддерживать стоимость, привязанную к доллару США. Цифровые активы связаны с рисками.",
-    security:"Безопасность",securityText:"Никому не сообщайте пароли и коды подтверждения. Внимательно проверяйте адреса и сети.",
-    contact:"Контакты",contactText:"Свяжитесь с нами по общим вопросам и запросам информации."
-  }
+const metinler={
+tr:["Dijital Varlıklar Hakkında Bilgilendirme","AYTAÇ TETHER EXCHANGE, USDT ve dijital varlıklar hakkında açık, anlaşılır ve sorumlu bilgilendirme sunmayı amaçlar.","Hakkımızda","Dijital varlıklar hakkında bilgilendirici içerikler sunmayı ve güvenlik farkındalığını desteklemeyi amaçlayan bilgilendirme platformudur.","Bilgilendirme","USDT (Tether), değerini ABD dolarına sabitlemeyi hedefleyen bir dijital varlıktır. Dijital varlıklar çeşitli riskler içerebilir.","Güvenlik","Şifrelerinizi ve doğrulama kodlarınızı kimseyle paylaşmayın. Adresleri ve ağ bilgilerini dikkatle kontrol edin.","İletişim","Genel bilgilendirme sorularınız için bizimle iletişime geçebilirsiniz."],
+en:["Information About Digital Assets","AYTAÇ TETHER EXCHANGE aims to provide clear and responsible information about USDT and digital assets.","About Us","An information platform sharing educational content about digital assets and security awareness.","Information","USDT (Tether) is a digital asset designed to maintain a value linked to the US dollar. Digital assets involve risks.","Security","Never share your passwords or verification codes. Carefully check addresses and network details.","Contact","Contact us for general information."],
+ar:["معلومات حول الأصول الرقمية","تهدف AYTAÇ TETHER EXCHANGE إلى تقديم معلومات واضحة ومسؤولة حول USDT والأصول الرقمية.","من نحن","منصة معلومات حول الأصول الرقمية والوعي الأمني.","معلومات","USDT أصل رقمي يهدف إلى الحفاظ على قيمة مرتبطة بالدولار الأمريكي. تنطوي الأصول الرقمية على مخاطر.","الأمان","لا تشارك كلمات المرور أو رموز التحقق. تحقق من العناوين والشبكات بعناية.","اتصل بنا","تواصل معنا للاستفسارات العامة."],
+ru:["Информация о цифровых активах","AYTAÇ TETHER EXCHANGE предоставляет понятную информацию о USDT и цифровых активах.","О нас","Информационная платформа о цифровых активах и безопасности.","Информация","USDT — цифровой актив, стремящийся поддерживать стоимость, привязанную к доллару США. Цифровые активы связаны с рисками.","Безопасность","Не сообщайте пароли и коды подтверждения. Проверяйте адреса и сети.","Контакты","Свяжитесь с нами по общим вопросам."]
 };
-
-function setLanguage(lang){
-  const t=translations[lang];
-  if(!t)return;
-  document.documentElement.lang=lang;
-  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
-  document.getElementById("main-title").textContent=t.title;
-  document.getElementById("main-description").textContent=t.desc;
-  document.getElementById("about-title").textContent=t.about;
-  document.getElementById("about-text").textContent=t.aboutText;
-  document.getElementById("info-title").textContent=t.info;
-  document.getElementById("info-text").textContent=t.infoText;
-  document.getElementById("security-title").textContent=t.security;
-  document.getElementById("security-text").textContent=t.securityText;
-  document.getElementById("contact-title").textContent=t.contact;
-  document.getElementById("contact-text").textContent=t.contactText;
+function dil(k){
+const a=metinler[k];if(!a)return;
+document.documentElement.lang=k;
+document.documentElement.dir=k==="ar"?"rtl":"ltr";
+const ids=["baslik","aciklama","hakkimizda-baslik","hakkimizda-yazi","bilgi-baslik","bilgi-yazi","guvenlik-baslik","guvenlik-yazi","iletisim-baslik","iletisim-yazi"];
+ids.forEach((id,i)=>document.getElementById(id).textContent=a[i]);
 }
 </script>
-
 </body>
 </html>
